@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bold Player</title>
+    <!-- daisyUI cdn -->
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@2.24.0/dist/full.css" rel="stylesheet" type="text/css" />
+    <!-- tailwind css -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+          theme: {
+            extend: {
+              colors: {
+                clifford: '#da373d',
+                header:'#FF5E19',
+                bgBody:'#CFCFCF',
+                bgCard: '#0D0D0D'
+              }
+            }
+          }
+        }
+      </script>
+</head>
+<body class="bg-gray-900 bg-bgBody">
+  <!-- header-section -->
+    <header class="bg-black py-10">
+        <div class="grid grid-cols-6 gap-4">
+            <div class="">
+                <img src="images/Group 12.png" alt="">
+            </div>
+            <div class="col-span-4 text-center flex flex-col items-center mt-32  mx-auto 2xl:w-2/3 relative">
+                <h1 class="text-7xl text-header  font-semibold mb-16">Bold Player</h1>
+                <div class="absolute top-1/3 left-2/4"><img src="images/Line Marker.png" alt=""></div>
+                <p class="text-lg text-white">Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit. Exercitation veniam consequat sunt nostrud amet.</p>
+
+            </div>
+            <div>
+                <div>
+                    <img src="images/Card-psg.png" alt="">
+                </div>
+                <div class="flex justify-end">
+                    <img src="images/soccer-goal-top-png-8.png" alt="">
+                </div>
+            </div>
+        </div>
+    </header>
+    <main>
+      <section class="container mx-auto mt-10">
+        <div class="grid grid-cols-4 gap-2 lg:gap-4">
+          <div class="col-span-4 sm:col-span-3">
+            <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-4 justify-items-center">
+              <!-- card-1 Lionel Messi -->
+              <div class="card card-compact w-3/4 bg-bgCard text-white shadow-xl">
+                <figure><img src="images/Lionel-Messi.png" alt="Shoes" /></figure>
+                <div class="card-body text-center">
+                  <h2 class="text-2xl font-bold text-center mt-5">Lionel Messi</h2>
+                  <div class="grid grid-cols-5 gap-4 row mb-10 text-gray-200">
+                    <p class="flex justify-end text-lg col-span-2">36 Goals</p>
+                    <p class="">.</p>
+                    <p class="flex justify-start text-lg col-span-2">120 Assist</p>
+                  </div>
+                  <div class="card-actions w-full">
+                    <button id="btn-masi" class="btn btn-disable btn-primary w-full">SELECT</button>
+                  </div>
+                </div>
+              </div>
+               <!-- end -->
+              <!-- card-2 Neymar Jr -->
+              <div class="card card-compact w-3/4 bg-bgCard text-white shadow-xl">
+                <figure><img src="images/Neymar-Jr.png" alt="Shoes" /></figure>
+                <div class="card-body text-center">
+                  <h2 class="text-2xl font-bold text-center mt-5">Neymar Jr</h2>
+                  <div class="grid grid-cols-5 gap-4 row mb-10 text-gray-200">
+                    <p class="flex justify-end text-lg col-span-2">36 Goals</p>
+                    <p class="">.</p>
+                    <p class="flex justify-start text-lg col-span-2">120 Assist</p>
+                  </div>
+                  <div class="card-actions w-full">
+                    <button id="btn-Neymar" class="btn btn-disable btn-primary w-full">SELECT</button>
+                  </div>
+                </div>
+              </div>
+               <!-- end -->
+              <!-- card-3 Kylian Mbappé-->
+              <div class="card card-compact w-3/4 bg-bgCard text-white shadow-xl">
+                <figure><img src="images/Kylian-Mbappe.png" alt="Shoes" /></figure>
+                <div class="card-body text-center">
+                  <h2 class="text-2xl font-bold text-center mt-5">Kylian Mbappé</h2>
+                  <div class="grid grid-cols-5 gap-4 row mb-10 text-gray-200">
+                    <p class="flex justify-end text-lg col-span-2">31 Goals</p>
+                    <p class="">.</p>
+                    <p class="flex justify-start text-lg col-span-2">110 Assist</p>
+                  </div>
+                  <div class="card-actions w-full">
+                    <button id="btn-Kylian" class="btn btn-disable btn-primary w-full">SELECT</button>
+                  </div>
+                </div>
+              </div>
+               <!-- end -->
+              <!-- card-4 Vítor Machado -->
+              <div class="card card-compact w-3/4 bg-bgCard text-white shadow-xl">
+                <figure><img src="images/Vítor-Machado.png" alt="Shoes" /></figure>
+                <div class="card-body text-center">
+                  <h2 class="text-2xl font-bold text-center mt-5">Vítor Machado</h2>
+                  <div class="grid grid-cols-5 gap-4 row mb-10 text-gray-200">
+                    <p class="flex justify-end text-lg col-span-2">30 Goals</p>
+                    <p class="">.</p>
+                    <p class="flex justify-start text-lg col-span-2">112 Assist</p>
+                  </div>
+                  <div class="card-actions w-full">
+                    <button id="btn-Machado" class="btn btn-disable btn-primary w-full">SELECT</button>
+                  </div>
+                </div>
+              </div>
+               <!-- end -->
+              <!-- card-5 Sergio Ramos-->
+              <div class="card card-compact w-3/4 bg-bgCard text-white shadow-xl">
+                <figure><img src="images/Sergio-Ramos.png" alt="Shoes" /></figure>
+                <div class="card-body text-center">
+                  <h2 class="text-2xl font-bold text-center mt-5">Sergio Ramos</h2>
+                  <div class="grid grid-cols-5 gap-4 row mb-10 text-gray-200">
+                    <p class="flex justify-end text-lg col-span-2">29 Goals</p>
+                    <p class="">.</p>
+                    <p class="flex justify-start text-lg col-span-2">116 Assist</p>
+                  </div>
+                  <div class="card-actions w-full">
+                    <button id="btn-Ramos" class="btn btn-disable btn-primary w-full">SELECT</button>
+                  </div>
+                </div>
+              </div>
+              <!-- end -->
+              <!-- card-6 Renato Sanches-->
+              <div class="card card-compact w-3/4 bg-bgCard text-white shadow-xl">
+                <figure><img src="images/Renato-Sanches.png" alt="Shoes" /></figure>
+                <div class="card-body text-center">
+                  <h2 class="text-2xl font-bold text-center mt-5">Renato Sanches</h2>
+                  <div class="grid grid-cols-5 gap-4 row mb-10 text-gray-200">
+                    <p class="flex justify-end text-lg col-span-2">29 Goals</p>
+                    <p class="">.</p>
+                    <p class="flex justify-start text-lg col-span-2">118 Assist</p>
+                  </div>
+                  <div class="card-actions w-full">
+                    <button id="btn-Renato" class="btn btn-disable btn-primary w-full">SELECT</button>
+                  </div>
+                </div>
+              </div>
+              <!-- end -->
+            </div>
+          </div>
+          <!-- Selected - V -->
+          <div class="">
+            <div class="bg-black text-white lg:p-5 p-2 w-80 sm:w-44 lg:w-full">
+              <h1 class="text-2xl font-semibold text-center pt-7">Selected - V</h1>
+              <div class="flex justify-center">
+                <img src="images/Ureg-Ureg Marker.png" alt="">
+              </div>
+              <ol class="list-decimal list-inside" id="selected-v">
+                
+              </ol>
+          </div>
+          <!-- end -->
+          <!-- Budget -->
+            <div class="bg-black text-white mt-5 lg:p-8 p-2 w-80 sm:w-44 lg:w-full">
+              <h1 class="text-2xl font-semibold text-center pt-7">Budget</h1>
+              <div class="flex justify-center">
+                <img src="images/Ureg-Ureg Marker.png" alt="">
+              </div>
+              <div class="grid grid-cols-2 mt-5">
+                <p class="text-lg text-gray-300 font-semibold">Per Player</p>
+                <input id="per-player" class="bg-black border-2 border-white p-2" type="text" value="1000">
+              </div>
+              <button id="btn-calculate-player" class="border-teal-700 border-2 my-6 text-white w-full py-2 hover:bg-slate-800 hover:border-2 hover:border-slate-800 text-lg">Calculate</button>
+              <div class="grid grid-cols-2 my-2 text-lg">
+                <p>Player Expenses</p>
+                <p>$<span id="insert-player-cost">0</span></p>
+              </div>
+              <!-- Manager -->
+              <div class="grid grid-cols-2 my-4 text-lg ">
+                <p>Manager</p>
+                <input id="manager-cost" class="bg-black border-2 border-white p-2" type="text" value="2000">
+              </div>
+              <div class="grid grid-cols-2 text-lg">
+                <p>Coach</p>
+                <input id="coach-cast" class="bg-black border-2 border-white p-2" type="text" value="2000">
+              </div>
+              <button id="btn-total-calculate" class=" my-6 bg-primary text-white w-full py-2 hover:bg-slate-800  text-lg">Calculate</button>
+              <div class="grid grid-cols-2 my-2 text-lg">
+                <p>Total</p>
+                <p>$<span id="insert-Total-cost">0</span></p>
+              </div>
+          </div>
+          <!-- end -->
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="py-10 text-center text-white bg-black mt-10">
+      <p>Copyright @ 2022 All Rights Reserved.</p>
+    </footer>
+
+
+
+
+    <script src="js/utility.js"></script>
+    <script src="js/app.js"></script>
+    <!-- tailwind css -->
+    <script src="tailwind.config.js"></script>
+    <!-- daisyUI cdn -->
+    <script src="https://cdn.tailwindcss.com"></script>
+</body>
+</html>
